@@ -68,4 +68,6 @@ Make sure your webcam is connected and functioning properly.
 
 - Pycaw
 
+- Youtube Tutorials
+
 - Idea inspired by Computer Vision gesture control systems
