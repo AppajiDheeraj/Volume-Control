@@ -21,7 +21,7 @@ This project uses **MediaPipe**, **OpenCV**, and **Pycaw** to detect your finger
 ## 🧰 Tech Stack
 
 - **Python**
-- **OpenCV** – Video capture and image drawing
+- **OpenCV** – Video capture and image drawings
 - **MediaPipe** – Hand landmark detection
 - **NumPy** – For interpolating volume range
 - **Pycaw** – System volume control (Windows only)
